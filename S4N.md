@@ -1,0 +1,1 @@
+**2020-06-05:** Es una excelente empresa actualmente estoy laborando allí. 100% remoto, muy enfocada en la parte humana. 
