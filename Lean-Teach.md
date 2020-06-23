@@ -17,3 +17,10 @@ El trabajo desde casa ha sido, aunque difícil para todos, agradable en muchos s
 Con el crecimiento acelerado de la compañía, también se evidencia la transformación sobremarcha de algunos departamentos que han quedado pequeños para lo que hoy es Lean Tech, sin embargo los managers y Tech Leads son ampliamente atentos y proactivos y esto permite un flujo positivo y eficiente de trabajo.
 
 En general, la experiencia ha sido excelente y recomiendo al 100% esta compañía.
+
+**2020-06-23:** yo ingrese a la compañía en noviembre de 2019 y esta es mi experiencia:
+Como dicen los comentarios arriba, es una empresa joven, apenas cumplimos nuestro primer año este mes y estoy feliz de trabajar en ella! yo vengo de un background comercial de muchos años y me dieron la oportunidad de entrar como desarrollador junior. Es una compañía que se preocupa por sus trabajadores, en esta pandemia nos permitieron llevarnos tanto el portátil como el monitor y hace poco empezaron a enviar las sillas de la oficina a quien lo quisiera.   
+
+Algunos de los beneficios que tenemos en la empresa son: Gimnasio con membresia black gratis, clases de ingles con profesora de planta, mentorias en la tecnología que trabajas o si quieres aprender otra nueva, Beer Friday's cada 15 días, desayuno gratis una vez al mes, plan carrera (si, si lo hay), un ambiente muy familiar y muchas personas dispuestas a ayudarte cuando lo necesitas. 
+
+Tenemos errores? por su puesto que si, pero que empresa no los tiene? Pero hay un equipo desde la cabeza apuntando a mejorar día a día y lo están logrando!! Es un gran sitio para trabajar!! 
