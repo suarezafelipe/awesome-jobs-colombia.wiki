@@ -7,3 +7,13 @@ Para todos los proyectos tiene que pasar por unos "tech leads" que generalmente 
 En algunos casos colocan personal por llenar el espacio y no tienen en cuenta sus skills personales. No tienen un estándar a nivel de salarios y eso depende de como tu llegues a negociar, no hay coordinación de operaciones con los managers, y en algunos casos el de operaciones a llegado directamente a criticar el trabajo de algunos equipos sin conocer las circunstancias que han tenido que llevar.
 
 WFH: solo puedes pedirlo entre Martes y Jueves, en caso de que el cliente venga a visitar se pierde el beneficio.
+
+**2020-06-23:** Después de 7 meses trabajando como desarrollador Backend en Lean Tech, comparto:
+
+Lean Tech es una empresa que apenas lleva 1 año en el mercado pero ha tenido un crecimiento bastante acelerado y hay razones por las cuales eso ha sido posible. Desde mi óptica como desarrollador, después de  6 meses trabajando con ellos, me dieron la oportunidad de demostrar mi nivel profesional, lo cual se vio acompañado con un nuevo cargo y una importante remuneración económica. Así mismo, las clases de inglés, las actividades diseñadas para entretener al equipo y el management de HR ha sido muy agradable y muy eficiente en todos los aspectos.
+
+El trabajo desde casa ha sido, aunque difícil para todos, agradable en muchos sentidos. Tuve la oportunidad de iniciar un proyecto desde cero al mismo tiempo que hacíamos el cambio a WFH y se me dio la oportunidad de elegir sobre las tecnologías que íbamos a trabajar y la estructura/planificación del proyecto con total libertad, así como los miembros del equipo se les ha permitido, desde el principio, elegir en qué partes del portal desean trabajar, donde encuentren más interés personal y/o profesional. 
+
+Con el crecimiento acelerado de la compañía, también se evidencia la transformación sobremarcha de algunos departamentos que han quedado pequeños para lo que hoy es Lean Tech, sin embargo los managers y Tech Leads son ampliamente atentos y proactivos y esto permite un flujo positivo y eficiente de trabajo.
+
+En general, la experiencia ha sido excelente y recomiendo al 100% esta compañía.
